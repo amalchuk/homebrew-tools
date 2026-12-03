@@ -1,6 +1,6 @@
 class Packer < Formula
-  url "https://github.com/hashicorp/packer/archive/refs/tags/v1.16.2.tar.gz"
-  sha256 "de0fb9c389dee6acc24d07ae2af02a3f6c30710cba474646325371cf0d62bc78"
+  url "https://github.com/hashicorp/packer/archive/refs/tags/v1.16.3.tar.gz"
+  sha256 "fac32fa544e6c2e20cc9a9ab850c589f1fe5bc1ec94f0a35c0a5a494060b347b"
   desc "Tool for creating identical machine images for multiple platforms"
   homepage "https://github.com/hashicorp/packer"
 
